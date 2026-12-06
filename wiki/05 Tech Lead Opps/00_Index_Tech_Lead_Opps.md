@@ -3,7 +3,7 @@ type: index
 tags: [tech-lead, business-opportunities, index, mining, energy, vaca-muerta, litio, cobre]
 sources: [[GEMINI.md]]
 confidence: high
-last_update: 2026-11-24
+last_update: 2026-12-06
 ---
 
 # Catálogo Integral de Oportunidades Tecnológicas (Tech Lead Opps)
@@ -29,7 +29,7 @@ Este documento centraliza y clasifica la totalidad de las tesis de inversión y 
 * **Próximo Movimiento:** Modelar el costo de hora ociosa y presentar piloto cerrado YPF-Vista Energy.
 
 ### [[SandLogistics_Ruta_Arenas_VacaMuerta]] - Trazabilidad & Despacho de Arenas de Fractura
-* **Resumen del Play:** SaaS de despacho y reserva de slots de descarga *just-in-time* para camiones de arena de fractura ante el récord de >28.000 etapas en 2026 y un salto proyectado a 39.000 etapas en 2027 (demanda >8M tn), reduciendo fletes que representan el 80% del costo puesto en pozo y optimizando hubs en Río Negro y Neuquén.
+* **Resumen del Play:** SaaS de despacho y reserva de slots de descarga *just-in-time* para camiones de arena de fractura ante el récord acumulado de **26.771 etapas ene–nov 2026** (nov: **2.743**, 97,7% oil) y proyección de **35.000–39.000 etapas en 2027** (demanda >8M tn), reduciendo fletes que representan el 80% del costo puesto en pozo.
 * **Tech Stack:** Slot reservation algorithm, Telemetría manifold de fractura, Geofencing IoT, QA/QC de proppants.
 * **Riesgo Crítico:** Resistencia de transportistas tradicionales a turnos estrictos y falta de conectividad continua en rutas provinciales.
 * **Apalancamiento RIGI:** Reducción directa de OPEX y costos de stand-by en proyectos masivos de shale (ej. Phoenix Global, Vista, Continental).
@@ -150,7 +150,7 @@ Este documento centraliza y clasifica la totalidad de las tesis de inversión y 
 ## 5. Vector Nuevos Frentes (Oct 2026) — Sin cobertura previa
 
 ### [[BelgranoTech_OpenAccess_SaaS]] - SaaS de Optimización Ferroviaria Open Access y Auditor CNRT ⭐ NUEVO
-* **Resumen del Play:** Plataforma SaaS B2B de gestión de slots, auditoría anti-discriminación CNRT (**Resolución 1984/2026**, BO 16/11/2026: plazos 30/60 días, desvíos >15% en horarios / >10% en peajes, reserva de capacidad) y routing multimodal para el Belgrano Cargas (apertura prorrogada al **21/12/2026**, con adenda obligatoria en Ramal C-14 para litio y [[Taca Taca]]).
+* **Resumen del Play:** Plataforma SaaS B2B de gestión de slots, auditoría anti-discriminación CNRT (**Resolución 1984/2026**: plazos 30/60 días, desvíos >15% horarios / >10% peajes, reserva de capacidad) y routing multimodal para el Belgrano Cargas (Licitación `504/2-0004-LPU26` en CONTRAT.AR prorrogada vía **Res. 2059/2026 - Circular N° 6** al **21/12/2026**, con adenda en Ramal C-14 para litio y [[Taca Taca]]).
 * **Tech Stack:** Algoritmo slot-allocation (MIP/CP-SAT con restricciones de vía única andina), Auditor SLA & Tarifas CNRT ([[Open Access Ferroviario Res 1984-2026 CNRT]]), GIS ferroviario, API AFIP/ARCA, integración SAP Ariba/Coupa.
 * **Riesgo Crítico:** Falta de telemetría unificada en la CNRT para auditar peajes y horarios en tiempo real, y riesgo de nuevas prórrogas licitatorias.
 * **Apalancamiento RIGI:** Proyectos RIGI e inversores en vía tienen reserva de capacidad garantizada por Res. 1984/2026 → el software que certifique equidad es clave para las mineras.

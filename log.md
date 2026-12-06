@@ -1,5 +1,23 @@
 # Log de Operaciones
 
+## [2026-12-06] intel | Ronda de inteligencia Antigravity (25 Nov - 06 Dic 2026): FID Argentina LNG US$ 50.750M (Res 2027/2026), RIGI Agua Rica/MARA US$ 6.394M, Fracturas Nov 2.743 y Cautelares Glaciares
+- **Investigación Web Dual en Vivo (Ventana 25 Nov – 06 Dic 2026):** Búsqueda y verificación de fuentes reales en los 5 vectores (`raw/2026-12-06_news_mining_energy.md`):
+    - *Vaca Muerta & O&G:* Firma oficial del **FID de Argentina LNG (30/11/2026)** entre [[YPF]] (36%), Eni (32%) y XRG/ADNOC (32%) tras aprobación RIGI PEELP vía **Resolución 2027/2026** (`MIDCO ARLNG I S.A.` y `UPCO ARLNG I S.A.`, **US$ 50.750 millones** computables, tope 31/12/2028, obras feb 2027); fracturas de noviembre alcanzaron **2.743 etapas** (+14,1% m/m, +50,5% i/a; **26.771 acumuladas** ene–nov, 97,7% petróleo; YPF 1.552, Pluspetrol 349, Vista 346); [[VMOS]] y *Duplicar Norte* a semanas del llenado (01/01/2027).
+    - *Cobre:* Aprobación formal RIGI de **[[Agua Rica]] / [[MARA]]** (Glencore, Catamarca) vía **Resolución 1854/2026** por **US$ 6.393,6M** totales (**US$ 3.310,6M** computables, tope 40% al 31/12/2028, obra 01/11/2027, operación 01/10/2031); [[Distrito Vicuña]] adjudicó 50 km del Corredor Norte en San Juan; corrección >14% del cobre LME (US$ 14.875 → US$ 12.122/tn); [[Los Azules]] estructura deuda con IFC; [[Taca Taca]] evalúa cuenca Las Burras rumbo a DIA y RIGI.
+    - *Litio:* Rio Tinto analiza sumar un tercer RIGI transversal en el NOA; Mesa del Litio refuerza talleres de proveedores y armonización normativa frente al Decreto 1366/2026.
+    - *RIGI, Glaciares & Regulatorio:* FARN y Greenpeace presentaron demandas colectivas y pedidos de cautelares contra la reforma de la [[Ley de Glaciares]]; Segunda Ronda de Negocios RIGI celebrada el **02/12/2026** en San Isidro; aprobación RIGI del Parque Eólico La Rinconada (Res. 1983/2026).
+    - *Infraestructura / Corredor Bioceánico:* **Resolución 2059/2026 (Circular Modificatoria N° 6)** formalizó en CONTRAT.AR (Licitación `504/2-0004-LPU26`, junto a Res. 1914/2026) la prórroga al **21/12/2026** del Belgrano Cargas Open Access manteniendo adendas en curso para el Ramal C-14.
+- **Nuevas Notas Creadas:**
+    - `wiki/07 Analisis Esceptico/Esceptico_Glaciares_Cautelares_vs_Plazos_RIGI.md` (análisis Red Team en 5 puntos sobre cautelares ambientales vs. topes RIGI al 31/12/2028 y caída del cobre).
+    - `wiki/04 Daily/2026-12-06_Daily_Report.md` (reporte consolidado de la ventana con síntesis escéptica).
+- **Entidades, Frameworks y Tesis Actualizadas:**
+    - `wiki/01 Projects/`: `YPF.md`, `Vaca Muerta.md`, `Agua Rica.md`, `MARA.md`, `Distrito Vicuña.md`, `Los Azules.md`, `Cobre.md`, `Catamarca.md`, `Litio.md`.
+    - `wiki/02 Frameworks/`: `RIGI.md`, `Ley de Glaciares.md`, `Corredor Bioceanico.md`.
+    - `wiki/03 Analysis/`: `Oportunidades y Conexiones.md`.
+    - `wiki/05 Tech Lead Opps/`: `BelgranoTech_OpenAccess_SaaS.md`, `SandLogistics_Ruta_Arenas_VacaMuerta.md`, `00_Index_Tech_Lead_Opps.md`.
+    - `wiki/06 Shadow APIs/`: `Open Access Ferroviario Res 1984-2026 CNRT.md`.
+- **Índice General:** Actualizado `index.md` (`[[Esceptico_Glaciares_Cautelares_vs_Plazos_RIGI]]` y `[[2026-12-06_Daily_Report]]`).
+
 ## [2026-11-24] intel | Ronda de inteligencia Antigravity (04-24 Nov 2026): Decreto 1366/2026, Res 1984/2026 Open Access, RIGI TGS US$ 3.244M y FID Argentina LNG
 - **Investigación Web Dual en Vivo (Ventana 04–24 Nov 2026):** Búsqueda y verificación de fuentes reales en los 5 vectores (`raw/2026-11-24_news_mining_energy.md`):
     - *Vaca Muerta & O&G:* Acumulado ene–oct 2026 de **24.028 etapas de fractura** (superando todo 2025 con dos meses de anticipación; oct 2.403 punciones; YPF ~60%); [[YPF]] fijó el **26/11/2026** para el FID de Argentina LNG Etapa 1 (~US$ 30.000M iniciales, obras feb 2027) y el **01/01/2027** para el llenado del [[VMOS]] (primeras exportaciones marzo 2027); [[TGS]] obtuvo aprobación RIGI mediante **Resoluciones 1976/2026 y 1977/2026** para su proyecto NGL (**US$ 3.244 millones+**).

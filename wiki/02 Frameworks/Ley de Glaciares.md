@@ -1,9 +1,9 @@
 ---
 type: framework
 tags: [mining, energy, regulatory]
-sources: [[2026-04-10_news_mining_energy.md]], [[2026-04-16_news_mining_energy.md]], [[2026-04-18_news_mining_energy.md]], [[2026-04-20_news_mining_energy.md]]
+sources: [[2026-04-10_news_mining_energy.md]], [[2026-04-16_news_mining_energy.md]], [[2026-04-18_news_mining_energy.md]], [[2026-04-20_news_mining_energy.md]], [[raw/2026-12-06_news_mining_energy.md]]
 confidence: high
-last_update: 2026-04-20
+last_update: 2026-12-06
 ---
 
 # Ley de Glaciares (Reforma 2026)
@@ -26,6 +26,10 @@ La reforma de la Ley 26.639 representa un cambio fundamental en el federalismo a
 - **Riesgo de Fragmentación:** Analistas advierten que la disparidad en la rigurosidad de los controles entre provincias podría generar un escenario de "competencia regulatoria" para atraer inversiones.
 - **Desbloqueo de Proyectos:** Se estima que la reforma destraba inversiones por más de **US$ 30.000 millones** en proyectos de cobre y oro que estaban frenados por la incertidumbre normativa, especialmente en San Juan (Pachón, Los Azules) y Salta (Taca Taca).
 - **Mesa del Cobre:** Los gobernadores de San Juan, Salta, Catamarca y Mendoza celebraron la sanción como el motor definitivo para la "revolución del cobre" en Argentina.
+
+## Ofensiva Judicial y Riesgo Cautelar (Noviembre - Diciembre 2026)
+- **Demandas Colectivas y Amparos de Inconstitucionalidad:** Organismos ambientales (**FARN**, **Greenpeace**) y colectivos ciudadanos presentaron demandas colectivas respaldadas por cientos de miles de firmas solicitando la inconstitucionalidad de la reforma y el dictado de medidas cautelares por riesgo hídrico.
+- **Pinza con Cronogramas RIGI al 31/12/2028:** Un freno judicial cautelar sobre áreas periglaciares colisiona directamente con los plazos legales rígidos de inversión mínima del [[RIGI]] (como el 40% al **31/12/2028** exigido en resoluciones aprobatorias recientes) y encarece el *project finance* tras la corrección del cobre en LME (ver análisis Red Team en [[Esceptico_Glaciares_Cautelares_vs_Plazos_RIGI]]).
 
 ## Conexiones
 - [[Mineria]]

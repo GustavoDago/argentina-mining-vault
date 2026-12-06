@@ -146,6 +146,7 @@
 - [[Esceptico_ENRGE_Regulador_Unico]]
 - [[Esceptico_Ganfeng_Pozuelos_PastosGrandes]]
 - [[Esceptico_Geotermia_Pozos]]
+- [[Esceptico_Glaciares_Cautelares_vs_Plazos_RIGI]]
 - [[Esceptico_Litio_Argentina_Chile]]
 - [[Esceptico_LLL_Oil_YPF]]
 - [[Esceptico_Marketplace_Tier2_VacaMuerta]]
@@ -176,6 +177,7 @@
 - [[PreMortem_VPP_SanJuan]]
 
 ## 04 Daily
+- [[2026-12-06_Daily_Report]]
 - [[2026-11-24_Daily_Report]]
 - [[2026-11-03_Daily_Report]]
 - [[2026-11-02_Daily_Report]]

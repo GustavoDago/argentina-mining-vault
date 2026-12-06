@@ -1,15 +1,15 @@
 ---
 type: tech-lead-opp
 tags: [opportunity, technology, energy, oil-gas, logistics, supply-chain, saas]
-sources: [[raw/2026-08-09_news_mining_energy.md]], [[raw/2026-08-11_news_mining_energy.md]], [[raw/2026-11-03_news_mining_energy.md]], [[Vaca Muerta]]
+sources: [[raw/2026-08-09_news_mining_energy.md]], [[raw/2026-08-11_news_mining_energy.md]], [[raw/2026-11-03_news_mining_energy.md]], [[raw/2026-12-06_news_mining_energy.md]], [[Vaca Muerta]]
 confidence: high
-last_update: 2026-11-03
+last_update: 2026-12-06
 ---
 
 # Opp: SandLogistics - Control de Trazabilidad y Despacho Multi-Modal de Arenas de Fractura
 
 ## 1. Oportunidad de Negocio (High-Leverage)
-La actividad en [[Vaca Muerta]] cierra 2026 superando las **28.000 etapas de fractura** y proyecta alcanzar **39.000 etapas en 2027 (+39%)**. Este salto operativo empuja la demanda de arena de fractura por encima de los **8 millones de toneladas anuales**. 
+La actividad en [[Vaca Muerta]] aceleró en noviembre de 2026 a **2.743 etapas de fractura** (segundo máximo histórico tras junio de 2026 de 2.760, **+14,1% mensual** y **+50,5% interanual**), alcanzando **26.771 etapas acumuladas** entre enero y noviembre (97,7% concentrado en petróleo: 2.681 etapas y apenas 62 en gas por TotalEnergies). Mientras [[YPF]] ejecutó 1.552 punciones (56,6%), operadoras independientes como [[Pluspetrol]] (349) y [[Vista Energy]] (346) lideran el pelotón perseguidor de cara al salto proyectado para 2027 (35.000–39.000 etapas), empujando la demanda de arena de fractura por encima de los **8 millones de toneladas anuales**.
 
 El transporte terrestre representa entre el **70% y el 80% del costo puesto en locación**. La saturación de las rutas provinciales de Neuquén y Río Negro (Ruta 7, Ruta 151, Ruta 6) y las colas de espera en los pads generan sobrecostos millonarios por paradas no programadas (*stand-by*) de los sets de fractura, valuados en más de US$ 50.000 a US$ 80.000 diarios por cuadrilla.
 
@@ -27,8 +27,8 @@ Existe una oportunidad crítica para un **middleware SaaS de agendamiento dinám
 
 ## 4. Análisis Escéptico y Riesgos Críticos
 - **Trade-off:** La resistencia de los choferes y empresas de transporte tradicionales a instalar dispositivos telemáticos o adherirse a turnos estrictos de descarga sin cobrar horas de espera.
-- **Riesgo Crítico:** Fragmentación del mercado: las grandes operadoras (YPF con AESA, Halliburton, SLB) operan con sistemas internos cerrados. La estrategia debe orientarse a operadoras independientes de escala media/alta (Vista, Pluspetrol, Phoenix, Continental) o a los propios consorcios logísticos de transporte de arena.
-- **Próximo Movimiento:** Desarrollar un conector API ligero con los SCADA de pozos para capturar el feed de bombeo de arena y simular el ahorro de stand-by en un cluster de 3 pads simultáneos.
+- **Riesgo Crítico:** Fragmentación del mercado: las grandes operadoras (YPF con AESA, Halliburton, SLB) operan con sistemas internos cerrados. La estrategia debe orientarse a operadoras independientes de escala media/alta (Pluspetrol, Vista, Phoenix, Continental) o a los propios consorcios logísticos de transporte de arena.
+- **Próximo Movimiento:** Desarrollar un conector API ligero con los SCADA de pozos para capturar el feed de bombeo de arena y simular el ahorro de stand-by en un cluster de 3 pads simultáneos para el segmento independiente antes del llenado de [[VMOS]] en enero de 2027.
 
 ---
 **Backlinks:** [[Vaca Muerta]], [[RIGI]], [[VMOS]], [[Oportunidades y Conexiones]].

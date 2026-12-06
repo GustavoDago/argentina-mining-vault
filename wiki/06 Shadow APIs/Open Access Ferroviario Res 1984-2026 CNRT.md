@@ -1,14 +1,14 @@
 ---
 type: shadow-api
 tags: [reverse-engineering, regulatory, railway, open-access, belgrano-cargas, cnrt, mining]
-sources: [[Corredor Bioceanico]], [[BelgranoTech_OpenAccess_SaaS]], [[raw/2026-11-24_news_mining_energy.md]]
+sources: [[Corredor Bioceanico]], [[BelgranoTech_OpenAccess_SaaS]], [[raw/2026-11-24_news_mining_energy.md]], [[raw/2026-12-06_news_mining_energy.md]]
 confidence: high
-last_update: 2026-11-24
+last_update: 2026-12-06
 ---
 
 # Shadow API: Open Access Ferroviario (Resolución 1984/2026 - CNRT)
 
-Ingeniería inversa normativa y operacional de la **Resolución 1984/2026** del Ministerio de Economía (publicada en el Boletín Oficial el **16 de noviembre de 2026**), que reglamenta la modalidad de acceso abierto (*Open Access*) para el transporte ferroviario de cargas bajo la desintegración vertical del Decreto 67/2025.
+Ingeniería inversa normativa y operacional de la **Resolución 1984/2026** del Ministerio de Economía (publicada en el Boletín Oficial el **16 de noviembre de 2026**), que reglamenta la modalidad de acceso abierto (*Open Access*) para el transporte ferroviario de cargas bajo la desintegración vertical del Decreto 67/2025, articulada operativamente con la Licitación Pública Nacional e Internacional de Etapa Múltiple **N° 504/2-0004-LPU26** en **CONTRAT.AR** (prorrogada al **21 de diciembre de 2026** mediante **Resolución 1914/2026** y **Resolución 2059/2026 - Circular Modificatoria N° 6**).
 
 ---
 

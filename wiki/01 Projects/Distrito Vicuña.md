@@ -1,9 +1,9 @@
 ---
 type: project
 tags: [mining, copper, rigi, san-juan]
-sources: [[raw/2026-04-16_news_mining_energy.md]], [[raw/2026-04-20_news_mining_energy.md]], [[raw/2026-07-16_news_mining_energy.md]], [[raw/2026-07-23_news_mining_energy.md]], [[raw/2026-08-01_news_mining_energy.md]], [[raw/2026-08-05_news_mining_energy.md]], [[raw/2026-08-09_news_mining_energy.md]], [[raw/2026-08-14_news_mining_energy.md]], [[raw/2026-08-16_news_mining_energy.md]], [[raw/2026-08-17_news_mining_energy.md]], [[raw/2026-09-30_batch_news_mining_energy.md]], [[raw/2026-11-24_news_mining_energy.md]]
+sources: [[raw/2026-04-16_news_mining_energy.md]], [[raw/2026-04-20_news_mining_energy.md]], [[raw/2026-07-16_news_mining_energy.md]], [[raw/2026-07-23_news_mining_energy.md]], [[raw/2026-08-01_news_mining_energy.md]], [[raw/2026-08-05_news_mining_energy.md]], [[raw/2026-08-09_news_mining_energy.md]], [[raw/2026-08-14_news_mining_energy.md]], [[raw/2026-08-16_news_mining_energy.md]], [[raw/2026-08-17_news_mining_energy.md]], [[raw/2026-09-30_batch_news_mining_energy.md]], [[raw/2026-11-24_news_mining_energy.md]], [[raw/2026-12-06_news_mining_energy.md]]
 confidence: high
-last_update: 2026-11-24
+last_update: 2026-12-06
 ---
 
 # Distrito Vicuña (San Juan)
@@ -42,6 +42,7 @@ Vicuña Corp. y el Gobierno de la Provincia de San Juan sellaron un acuerdo marc
 ## 4. Avances Operativos y Energéticos (Septiembre 2026)
 - **Autorización Eléctrica de Extra Alta Tensión (500 kV y 220 kV):** El Gobierno nacional autorizó formalmente a Vicuña Corp a diseñar, construir y operar su propia infraestructura de transporte eléctrico bajo el esquema regulatorio de **"el beneficiario paga"**, blindando el suministro de Josemaría y Filo del Sol sin desestabilizar la red pública de San Juan.
 - **Capacitación y Empleo Local:** En fase de trabajos tempranos, el proyecto alcanzó los **300 operadores especializados** certificados en maquinaria pesada de alta cordillera, con un **97% de mano de obra sanjuanina**.
+- **Adjudicación Corredor Norte (Noviembre 2026):** Vicuña adjudicó la construcción de **50 kilómetros de carretera de alta montaña** correspondientes a los tramos E y F del **Corredor Norte** en San Juan, destrabando un cuello de botella logístico clave de preconstrucción.
 - **Campaña de Perforación 2026-2027:** Inicio de una campaña masiva de exploración de **55.500 metros** de perforación focalizada en Filo del Sol.
 
 ---
