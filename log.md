@@ -1,5 +1,10 @@
 # Log de Operaciones
 
+## [2026-12-06] refine | Evolución de HydroTrust_Puna_Hidrico como Escudo Probatorio Anti-Cautelares (Ley de Glaciares vs. Plazos RIGI)
+- **Pivote Estratégico (`wiki/05 Tech Lead Opps/HydroTrust_Puna_Hidrico.md`):** Expandida la tesis original de monitoreo piezométrico en salares de litio hacia un **Escudo Probatorio Hidrogeológico-Periglacial Anti-Cautelares** aplicable a proyectos de cobre de alta cordillera ([[Agua Rica]]/[[MARA]], [[Distrito Vicuña]], [[Los Azules]], cuenca Las Burras en [[Taca Taca]]) para proteger los plazos mínimos de inversión RIGI al **31/12/2028** frente a demandas colectivas contra la [[Ley de Glaciares]].
+- **Integración Forense (`PreMortem_HydroTrust`):** Incorporada cadena de custodia procesal basada en 5-8 nodos MIL-STD-810H calibrados en campo vía laboratorios acreditados **OAA** (IRAM 29012/2575) + actas notariales, agregación multi-fuente (SEGEMAR/IANIGLA/EIA/universidades), modelo comercial anti-cíclico con **IFC/BID/CAF** como pagadores primarios y análisis escéptico en 5 puntos.
+- **Catálogo Maestro (`wiki/05 Tech Lead Opps/00_Index_Tech_Lead_Opps.md`):** Sincronizado el resumen, stack técnico, riesgo crítico, apalancamiento RIGI y próximo movimiento de `[[HydroTrust_Puna_Hidrico]]`.
+
 ## [2026-12-06] intel | Ronda de inteligencia Antigravity (25 Nov - 06 Dic 2026): FID Argentina LNG US$ 50.750M (Res 2027/2026), RIGI Agua Rica/MARA US$ 6.394M, Fracturas Nov 2.743 y Cautelares Glaciares
 - **Investigación Web Dual en Vivo (Ventana 25 Nov – 06 Dic 2026):** Búsqueda y verificación de fuentes reales en los 5 vectores (`raw/2026-12-06_news_mining_energy.md`):
     - *Vaca Muerta & O&G:* Firma oficial del **FID de Argentina LNG (30/11/2026)** entre [[YPF]] (36%), Eni (32%) y XRG/ADNOC (32%) tras aprobación RIGI PEELP vía **Resolución 2027/2026** (`MIDCO ARLNG I S.A.` y `UPCO ARLNG I S.A.`, **US$ 50.750 millones** computables, tope 31/12/2028, obras feb 2027); fracturas de noviembre alcanzaron **2.743 etapas** (+14,1% m/m, +50,5% i/a; **26.771 acumuladas** ene–nov, 97,7% petróleo; YPF 1.552, Pluspetrol 349, Vista 346); [[VMOS]] y *Duplicar Norte* a semanas del llenado (01/01/2027).

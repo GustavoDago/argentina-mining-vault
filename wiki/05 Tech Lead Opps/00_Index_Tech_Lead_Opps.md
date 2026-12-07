@@ -53,12 +53,12 @@ Este documento centraliza y clasifica la totalidad de las tesis de inversión y 
 
 ## 2. Vector Puna / Litio & Cobre
 
-### [[HydroTrust_Puna_Hidrico]] - Auditoría Neutral & Agregación Piezométrica Profunda
-* **Resumen del Play:** Auditoría independiente y agregación SaaS de datos hidrogeológicos profundos (50-200m) en salares de litio (Catamarca/Jujuy), validados legalmente con nodos de referencia calibrados por el INTI para blindar la licencia social post-cautelar.
-* **Tech Stack:** SaaS Multi-Tenant, Nodos IoT rugerizados (MIL-STD-810H), Certificación IRAM 29012 / OAA.
-* **Riesgo Crítico:** Descalce temporal de 12-18 meses en tiempos de contratación de organismos multilaterales (BID/IFC).
-* **Apalancamiento RIGI:** Elegible para financiamiento verde multilateral ESG y cupo de proveedor local (20%).
-* **Próximo Movimiento:** Formar consorcio de auditoría neutral con la Universidad Nacional de Catamarca (UNCA).
+### [[HydroTrust_Puna_Hidrico]] - Escudo Probatorio Hidrogeológico y Periglacial Anti-Cautelares ⭐ PIVOTE DIC 2026
+* **Resumen del Play:** Plataforma neutral de evidencia pericial continua ("litigation-ready") para acuíferos profundos de litio (50-200m) y áreas periglaciares/cuencas cupríferas ([[Agua Rica]]/[[MARA]], [[Distrito Vicuña]], [[Los Azules]], cuenca Las Burras en [[Taca Taca]]), blindando los cronogramas **RIGI al 31/12/2028** frente a cautelares de la [[Ley de Glaciares]] con pagador anchor multilateral (IFC/BID).
+* **Tech Stack:** SaaS Multi-Tenant de acceso diferenciado, 5-8 nodos MIL-STD-810H con mantenimiento OEM, Calibración IRAM 29012/2575 vía laboratorios OAA en campo + actas notariales.
+* **Riesgo Crítico:** Conflicto de incentivos si el monitoreo neutral detecta anomalías hídricas adversas y descalce temporal de 12-18 meses en contratación de multilaterales (IFC/BID).
+* **Apalancamiento RIGI:** Protege el plazo obligatorio del 40% mínimo computable al **31/12/2028**, habilita financiamiento multilateral ESG y computa en el 20% local (vía laboratorios OAA y universidades provinciales).
+* **Próximo Movimiento:** Protocolo de admisibilidad procesal con estudio litigante + convenio laboratorio OAA/UNSJ-UNCA y presentación a oficiales ESG de IFC ([[Los Azules]]) y [[Agua Rica]]/[[MARA]].
 
 ### [[VPP_Mineria_San_Juan]] - Virtual Power Plant & Orquestación de Microredes Cobre
 * **Resumen del Play:** Plataforma de Energía Virtual (VPP) que coordina fuentes de generación *on-site* (solar, eólica, BESS, GNL) para megaproyectos de cobre en San Juan aislados o restringidos por la saturación de la red de 500kV.
