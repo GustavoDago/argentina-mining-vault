@@ -62,10 +62,10 @@ graph TD
     VM --> |Llenado 01/01/2027 / Duplicar Norte| VMOS[Oleoducto VMOS]
     VMOS --> RioNegro
     VM --> TGS
-    VM --> |97,7% Oil / Pluspetrol-Vista| FracSets[Tensión Frac Sets y >8M tn Arenas]
+    VM --> |"97,7% Oil / Pluspetrol-Vista"| FracSets["Tensión Frac Sets y >8M tn Arenas"]
     FracSets --> SandSaaS[[SandLogistics Ruta Arenas SaaS]]
 
-    Glaciares[Demandas FARN/Greenpeace Ley Glaciares] --> |Pinza vs Tope 31/12/2028 + Cobre LME -14%| PinzaCobre[[Esceptico Glaciares vs Plazos RIGI]]
+    Glaciares["Demandas FARN/Greenpeace Ley Glaciares"] --> |"Pinza vs Tope 31/12/2028 + Cobre LME -14%"| PinzaCobre[[Esceptico Glaciares vs Plazos RIGI]]
     Vicuña --> PinzaCobre
     MARA --> PinzaCobre
     TacaTaca --> PinzaCobre
